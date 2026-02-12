@@ -1,16 +1,26 @@
-# React + Vite
+Immersive Cinematic UI — Тестове завдання
+Посилання на демо
+test-task-frontend-interactive-dev-six.vercel.app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Відео-огляд
+https://drive.google.com/file/d/1VQ9nojdHbuUS7AZEppQVXIcwAz0nGVn3/view?usp=sharing
 
-Currently, two official plugins are available:
+Технічний стек
+Фреймворк: React (Vite)
+Анімації: GSAP (ScrollTrigger)
+Плавний скрол: Lenis
+Стилізація: SCSS / CSS
+Підхід до реалізації
+Головним завданням було відтворити "кінематографічність" оригінального сайту без використання важкої 3D-графіки.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Я вирішив замінити 3D-модель на атмосферне фонове відео з ефектом паралаксу та накладанням шуму (film grain). Це дозволило досягти глибини зображення та зберегти високу продуктивність.
 
-## React Compiler
+Ключові технічні рішення:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Lenis: Стандартний скрол браузера занадто різкий для такого типу інтерфейсів. Lenis додав необхідну інерцію та плавність.
+GSAP ScrollTrigger: Використано для реалізації горизонтального скролу в секції історії (Story.jsx) та синхронізації анімацій тексту.
+Оптимізація: Відео завантажується локально з папки public, щоб уникнути блокувань (CORS) та затримок мережі.
+Використання AI
+Я використовував AI-інструменти (ChatGPT/Gemini) для генерації базової структури компонентів, пошуку ідей для заміни 3D (вибір відео-паралаксу) та створення текстів-заглушок. Логіка анімацій та фінальна стилізація були написані та налаштовані вручну.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Я ЧИТАВ ТЕКСТ З notion ТОМУ ВИБАЧАЮСЬ ЯКЩО ЗАПИНАВСЯ АБО ВИМОВЛЯВ НЕ ТАК!

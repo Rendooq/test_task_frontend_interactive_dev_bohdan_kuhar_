@@ -1,6 +1,6 @@
 Immersive Cinematic UI — Тестове завдання
 Посилання на демо
-test-task-frontend-interactive-dev-six.vercel.app
+https://test-task-frontend-interactive-dev-six.vercel.app/
 
 Відео-огляд
 https://drive.google.com/file/d/1VQ9nojdHbuUS7AZEppQVXIcwAz0nGVn3/view?usp=sharing
